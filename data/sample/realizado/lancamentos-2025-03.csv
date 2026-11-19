@@ -1,0 +1,27 @@
+data,codigo_conta,descricao_conta,centro_custo,value,documento
+2025-03-17,3.01.001,Venda de produtos,Matriz,448032.74,DOC-202503-0001
+2025-03-19,3.01.002,Venda de servicos,Matriz,47357.26,DOC-202503-0002
+2025-03-25,3.02.001,Devolucoes de venda,Matriz,17734.80,DOC-202503-0003
+2025-03-02,3.02.002,Impostos sobre venda,Matriz,85935.51,DOC-202503-0004
+2025-03-17,4.01.001,Custo da mercadoria vendida,Matriz,222307.64,DOC-202503-0005
+2025-03-03,4.01.002,Frete sobre compra,Matriz,12157.10,DOC-202503-0006
+2025-03-01,5.01.001,Folha de pagamento,Matriz,17078.69,DOC-202503-0007
+2025-03-17,5.01.001,Folha de pagamento,Filial Bauru,14813.02,DOC-202503-0008
+2025-03-28,5.01.001,Folha de pagamento,Matriz,16168.66,DOC-202503-0009
+2025-03-27,5.01.002,Beneficios,Matriz,3814.85,DOC-202503-0010
+2025-03-10,5.01.002,Beneficios,Filial Bauru,2724.32,DOC-202503-0011
+2025-03-24,5.01.002,Beneficios,Matriz,4632.59,DOC-202503-0012
+,,TOTAL DO PERIODO,,965230.33,
+2025-03-04,5.02.001, Aluguel,Matriz,6762.87,DOC-202503-0013
+2025-03-04,5.02.001,aluguel,Filial Bauru,7237.13,DOC-202503-0014
+2025-03-24,5.02.002,Energia e agua,Matriz,5087.36,DOC-202503-0015
+2025-03-28,5.02.003,Software e licencas,Matriz,1827.22,DOC-202503-0016
+2025-03-22,5.02.003,Software e licencas,Filial Bauru,1424.96,DOC-202503-0017
+2025-03-08,5.03.001,Marketing ,Matriz,9134.03,DOC-202503-0018
+2025-03-09,5.03.001,marketing,Filial Bauru,7767.78,DOC-202503-0019
+2025-03-11,5.03.002,Comissao de vendas,Matriz,7823.43,DOC-202503-0020
+2025-03-04,5.03.002,Comissao de vendas,Filial Bauru,7357.60,DOC-202503-0021
+2025-03-11,5.03.002,Comissao de vendas,Matriz,4820.99,DOC-202503-0022
+2025-03-05,5.04.001,Frete sobre venda,Matriz,5852.29,DOC-202503-0023
+2025-03-23,5.04.001,Frete sobre venda,Filial Bauru,7377.49,DOC-202503-0024
+,,,,,

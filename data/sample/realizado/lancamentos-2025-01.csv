@@ -1,0 +1,25 @@
+data;codigo_conta;descricao_conta;centro_custo;valor;documento
+01/01/2025;3.01.001;Venda de produtos;Matriz;382694,68;DOC-202501-0001
+23/01/2025;3.01.002;Venda de servicos;Matriz;44342,65;DOC-202501-0002
+06/01/2025;3.02.001;Devolucoes de venda;Matriz;12198,28;DOC-202501-0003
+22/01/2025;3.02.002;Impostos sobre venda;Matriz;78950,62;DOC-202501-0004
+07/01/2025;4.01.001;Custo da mercadoria vendida;Matriz;192270,46;DOC-202501-0005
+13/01/2025;4.01.002;Frete sobre compra;Matriz;9262,57;DOC-202501-0006
+12/01/2025;5.01.001;Folha de pagamento;Matriz;42869,88;DOC-202501-0007
+03/01/2025;5.01.002;Beneficios;Matriz;3054,11;DOC-202501-0008
+25/01/2025;5.01.002;Beneficios;Filial Bauru;3453,98;DOC-202501-0009
+11/01/2025;5.01.002;Beneficios;Matriz;3844,64;DOC-202501-0010
+08/01/2025;5.02.001;aluguel;Matriz;8213,48;DOC-202501-0011
+;;TOTAL DO PERIODO;;833806,04;
+25/01/2025;5.02.001; Aluguel;Filial Bauru;5786,52;DOC-202501-0012
+16/01/2025;5.02.002;Energia e água;Matriz;3957,72;DOC-202501-0013
+14/01/2025;5.02.003;Software e licencas;Matriz;3564,45;DOC-202501-0014
+22/01/2025;5.03.001;Marketing;Matriz;4181,24;DOC-202501-0015
+14/01/2025;5.03.001;Marketing ;Filial Bauru;4157,29;DOC-202501-0016
+22/01/2025;5.03.001;marketing;Matriz;5029,91;DOC-202501-0017
+01/01/2025;5.03.002;Comissao de vendas;Matriz;4310,33;DOC-202501-0018
+21/01/2025;5.03.002;Comissao de vendas;Filial Bauru;3810,14;DOC-202501-0019
+10/01/2025;5.03.002;Comissao de vendas;Matriz;4824,17;DOC-202501-0020
+11/01/2025;5.04.001;Frete sobre venda;Matriz;5883,62;DOC-202501-0021
+28/01/2025;5.04.001;Frete sobre venda;Filial Bauru;7145,30;DOC-202501-0022
+;;;;;

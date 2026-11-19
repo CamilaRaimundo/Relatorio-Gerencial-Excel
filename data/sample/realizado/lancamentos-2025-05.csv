@@ -1,0 +1,26 @@
+﻿data;codigo_conta;descricao_conta;centro_custo;valor;documento
+12/05/2025;3.01.001;Venda de produtos;Matriz;399288,16;DOC-202505-0001
+22/05/2025;3.01.002;Venda de servicos;Matriz;78799,96;DOC-202505-0002
+21/05/2025;3.02.001;Devolucoes de venda;Matriz;12342,59;DOC-202505-0003
+26/05/2025;3.02.002;Impostos sobre venda;Matriz;83464,89;DOC-202505-0004
+19/05/2025;4.01.001;Custo da mercadoria vendida;Matriz;213186,48;DOC-202505-0005
+28/05/2025;4.01.002;Frete sobre compra;Matriz;8829,85;DOC-202505-0006
+06/05/2025;5.01.001;Folha de pagamento;Matriz;12135,34;DOC-202505-0007
+15/05/2025;5.01.001;Folha de pagamento;Filial Bauru;20931,46;DOC-202505-0008
+27/05/2025;5.01.001;Folha de pagamento;Matriz;21198,10;DOC-202505-0009
+02/05/2025;5.01.002;Beneficios;Matriz;9209,24;DOC-202505-0010
+18/05/2025;5.02.001;aluguel;Matriz;4938,60;DOC-202505-0011
+;;TOTAL DO PERIODO;;929231,45;
+24/05/2025;5.02.001;aluguel;Filial Bauru;4922,01;DOC-202505-0012
+02/05/2025;5.02.001;Aluguel;Matriz;4139,39;DOC-202505-0013
+28/05/2025;5.02.002;Energia e água;Matriz;2022,58;DOC-202505-0014
+09/05/2025;5.02.002;Energia e agua;Filial Bauru;1198,93;DOC-202505-0015
+04/05/2025;5.02.002;Energia e agua;Matriz;1428,93;DOC-202505-0016
+23/05/2025;5.02.003;Software e licencas;Matriz;1507,57;DOC-202505-0017
+12/05/2025;5.02.003;Software e licencas;Filial Bauru;1607,90;DOC-202505-0018
+23/05/2025;5.03.001;marketing;Matriz;15557,47;DOC-202505-0019
+09/05/2025;5.03.002;Comissao de vendas;Matriz;17902,56;DOC-202505-0020
+10/05/2025;5.04.001;Frete sobre venda;Matriz;4386,79;DOC-202505-0021
+27/05/2025;5.04.001;Frete sobre venda;Filial Bauru;3706,96;DOC-202505-0022
+26/05/2025;5.04.001;Frete sobre venda;Matriz;6525,69;DOC-202505-0023
+;;;;;
