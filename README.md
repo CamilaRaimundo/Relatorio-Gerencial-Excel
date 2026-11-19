@@ -150,12 +150,6 @@ trabalho com os scripts de `excel/power_query/`, importar a macro de
 - VBA não tem teste automatizado. A lógica crítica dele, que é conferir se a
   DRE fecha, está duplicada em Python e testada lá.
 
-## Uso de IA
-
-Este projeto foi estruturado com apoio de ferramentas de IA generativa.
-Modelagem, regras de negócio, revisão do código e conclusões foram revisadas e
-validadas por Camila Pereira Raimundo.
-
 ## Autora
 
 Camila Pereira Raimundo
