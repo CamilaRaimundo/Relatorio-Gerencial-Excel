@@ -25,6 +25,7 @@ from relatorio_gerencial.application.fechamento import (
     valores_esperados,
 )
 from relatorio_gerencial.infrastructure.gerador import gerar_tudo
+from shared.execucao import atual, medir
 from shared.indicadores import formatar_reais
 from shared.registro import configurar
 from shared.semente import Semente
@@ -71,6 +72,7 @@ def gerar(
 
 
 @app.command()
+@medir("p2", "fechar")
 def fechar(
     pasta: Annotated[Path, typer.Option(help="Pasta com os CSVs mensais")] = PASTA_PADRAO,
     saida: Annotated[Path, typer.Option(help="Onde gravar o resultado")] = PASTA_SAIDA,
@@ -80,6 +82,10 @@ def fechar(
     gerados = gravar_saidas(resultado, saida)
 
     relatorio = resultado.relatorio_de_leitura
+    medicao = atual()
+    medicao.contar("lidas", relatorio.linhas_brutas)
+    medicao.rejeitar("data_invalida", relatorio.linhas_com_data_invalida)
+    medicao.rejeitar("valor_invalido", relatorio.linhas_com_valor_invalido)
     console.print(f"[bold]Leitura:[/bold] {relatorio.resumir()}")
     console.print(f"[bold]Competências fechadas:[/bold] {len(resultado.competencias)}")
     for caminho in gerados:
