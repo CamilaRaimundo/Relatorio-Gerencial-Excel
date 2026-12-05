@@ -101,7 +101,6 @@ ou 5) combina com a natureza cadastrada.
 ### Passo 1: gerar a base
 
 ```bash
-cd p2-relatorio-gerencial-excel
 uv run p2 gerar
 ```
 

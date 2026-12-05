@@ -1,5 +1,9 @@
 # P2. Relatório gerencial automatizado em Excel
 
+[![CI](https://github.com/CamilaRaimundo/p2-relatorio-gerencial-excel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CamilaRaimundo/p2-relatorio-gerencial-excel/actions/workflows/ci.yml)
+
+Parte do [portfólio de BI e ciência de dados](https://github.com/CamilaRaimundo/portfolio-dados) de Camila Pereira Raimundo. Página do projeto no site: [camila-raimundo.vercel.app/p2](https://camila-raimundo.vercel.app/p2).
+
 Como fechar o relatório mensal de uma empresa em minutos, quando os doze
 arquivos chegam cada um de um jeito.
 
@@ -98,9 +102,8 @@ Números medidos na execução com a semente padrão, não estimados:
 ## Como rodar
 
 ```bash
-uv sync --all-packages --all-groups
+uv sync --all-groups
 
-cd p2-relatorio-gerencial-excel
 uv run p2 gerar                      # cria os 12 CSVs com a sujeira
 uv run p2 fechar                     # consolida, calcula a DRE e grava
 uv run p2 conferir --competencia 2025-03
@@ -125,8 +128,8 @@ Os 23 testes de propriedade geram 100 exemplos cada, então uma execução
 completa exercita cerca de 2.700 casos distintos.
 
 ```bash
-uv run pytest p2-relatorio-gerencial-excel
-uv run pytest p2-relatorio-gerencial-excel --cov=relatorio_gerencial
+uv run pytest
+uv run pytest --cov=relatorio_gerencial
 ```
 
 Dois defeitos reais foram encontrados por teste de propriedade e não por
