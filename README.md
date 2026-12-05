@@ -1,8 +1,8 @@
-# P2. Relatório gerencial automatizado em Excel
+# Relatório Gerencial em Excel
 
-[![CI](https://github.com/CamilaRaimundo/p2-relatorio-gerencial-excel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CamilaRaimundo/p2-relatorio-gerencial-excel/actions/workflows/ci.yml)
+[![CI](https://github.com/CamilaRaimundo/Relatorio-Gerencial-Excel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CamilaRaimundo/Relatorio-Gerencial-Excel/actions/workflows/ci.yml)
 
-Parte do [portfólio de BI e ciência de dados](https://github.com/CamilaRaimundo/portfolio-dados) de Camila Pereira Raimundo. Site do projeto: [camila-raimundo-p2.vercel.app](https://camila-raimundo-p2.vercel.app).
+Parte do [Portfólio de Ciência de Dados](https://github.com/CamilaRaimundo/Portfolio-Ciencia-de-Dados) de Camila Pereira Raimundo. Site do projeto: [relatorio-gerencial-excel.vercel.app](https://relatorio-gerencial-excel.vercel.app).
 
 Como fechar o relatório mensal de uma empresa em minutos, quando os doze
 arquivos chegam cada um de um jeito.
