@@ -10,6 +10,7 @@ código de saída, o texto impresso e os arquivos gerados.
 
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 import pandas as pd
@@ -19,6 +20,14 @@ from typer.testing import CliRunner
 from relatorio_gerencial.cli import app
 
 runner = CliRunner()
+
+# No GitHub Actions o Typer força cor na ajuda, e o código de cor entra no
+# meio do texto ("--help" vira "-" + cor + "-help"). Compara sem a cor.
+_COR = re.compile(r"\[[0-9;]*m")
+
+
+def _texto(saida: str) -> str:
+    return _COR.sub("", saida)
 
 
 @pytest.fixture
@@ -51,7 +60,7 @@ class TestComandoGerar:
     def test_avisa_que_os_dados_sao_simulados(self, pasta_de_trabalho):
         """Exigência de ética: o carimbo aparece onde a pessoa olha."""
         resultado = runner.invoke(app, ["gerar"])
-        assert "simulados" in resultado.output.lower()
+        assert "simulados" in _texto(resultado.output).lower()
 
     def test_aceita_pasta_de_destino(self, pasta_de_trabalho):
         runner.invoke(app, ["gerar", "--pasta", "outra"])
@@ -158,7 +167,7 @@ class TestAjudaEOpcoesGerais:
 
     def test_a_ajuda_avisa_que_os_dados_sao_simulados(self):
         resultado = runner.invoke(app, ["--help"])
-        assert "simulados" in resultado.output.lower()
+        assert "simulados" in _texto(resultado.output).lower()
 
     def test_a_opcao_verbosa_e_aceita(self, pasta_de_trabalho):
         resultado = runner.invoke(app, ["--verboso", "gerar"])
@@ -168,4 +177,4 @@ class TestAjudaEOpcoesGerais:
     def test_cada_comando_tem_ajuda(self, comando):
         resultado = runner.invoke(app, [comando, "--help"])
         assert resultado.exit_code == 0
-        assert "--help" in resultado.output
+        assert "--help" in _texto(resultado.output)
