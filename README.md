@@ -114,11 +114,11 @@ tipos de defeito, para quem quiser rodar o teste sem gerar nada antes.
 
 ## Testes
 
-**426 testes, 99% de cobertura de linha e de ramo.**
+**427 testes, 99% de cobertura de linha e de ramo.**
 
 | Tipo | Quantidade | O que verifica |
 | --- | --- | --- |
-| Unitário | 204 | Cada regra do plano de contas, da DRE e da conversão |
+| Unitário | 205 | Cada regra do plano de contas, da DRE e da conversão |
 | Propriedade (Hypothesis) | 23 | Invariantes com entrada sorteada, 100 exemplos cada |
 | Qualidade de dados | 99 | Cada defeito injetado e o esquema pandera |
 | Ponta a ponta | 76 | Caminho completo e plausibilidade financeira |
