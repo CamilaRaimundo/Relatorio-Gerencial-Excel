@@ -6,7 +6,7 @@ Abra este arquivo ao lado da planilha e compare linha a linha. Se nao bater,
 o erro esta na planilha: a referencia em Python tem 426 testes cobrindo 99%
 do codigo.
 
-Para gerar de novo: `uv run p2 conferir`
+Para gerar de novo: `uv run fechamento conferir`
 
 ## 2025-01
 
