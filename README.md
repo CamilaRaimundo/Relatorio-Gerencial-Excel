@@ -11,6 +11,8 @@ arquivos chegam cada um de um jeito.
 > por semente fixa e calibrada contra demonstração pública de companhia aberta
 > do setor, como está em [docs/calibracao_da_base.md](docs/calibracao_da_base.md).
 
+![O ano fechou 17,3% acima do orçado no resultado operacional.](docs/resultado.png)
+
 ## O problema
 
 Um fechamento mensal não demora um dia porque somar é difícil. Demora porque
@@ -104,9 +106,9 @@ Números medidos na execução com a semente padrão, não estimados:
 ```bash
 uv sync --all-groups
 
-uv run p2 gerar                      # cria os 12 CSVs com a sujeira
-uv run p2 fechar                     # consolida, calcula a DRE e grava
-uv run p2 conferir --competencia 2025-03
+uv run fechamento gerar                      # cria os 12 CSVs com a sujeira
+uv run fechamento fechar                     # consolida, calcula a DRE e grava
+uv run fechamento conferir --competencia 2025-03
 ```
 
 A pasta `data/sample/` traz três meses versionados (10 KB) que cobrem todos os

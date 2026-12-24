@@ -1,10 +1,10 @@
-"""Linha de comando do P2.
+"""Linha de comando do Relatório Gerencial em Excel.
 
 Tres comandos, na ordem em que sao usados:
 
-    p2 gerar      cria os CSVs de origem com a sujeira proposital
-    p2 fechar     consolida, calcula a DRE e grava as saidas
-    p2 conferir   imprime os valores que o Excel precisa mostrar
+    fechamento gerar      cria os CSVs de origem com a sujeira proposital
+    fechamento fechar     consolida, calcula a DRE e grava as saidas
+    fechamento conferir   imprime os valores que o Excel precisa mostrar
 
 Este e o unico modulo onde imprimir na tela e certo: aqui tem uma pessoa
 olhando. No resto do projeto a saida vai para o log.
@@ -31,7 +31,7 @@ from shared.registro import configurar
 from shared.semente import Semente
 
 app = typer.Typer(
-    help="P2: relatório gerencial automatizado. Dados simulados.",
+    help="Relatório gerencial automatizado. Dados simulados.",
     no_args_is_help=True,
     add_completion=False,
 )
@@ -72,7 +72,7 @@ def gerar(
 
 
 @app.command()
-@medir("p2", "fechar")
+@medir("relatorio_excel", "fechar")
 def fechar(
     pasta: Annotated[Path, typer.Option(help="Pasta com os CSVs mensais")] = PASTA_PADRAO,
     saida: Annotated[Path, typer.Option(help="Onde gravar o resultado")] = PASTA_SAIDA,

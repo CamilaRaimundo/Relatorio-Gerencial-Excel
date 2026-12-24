@@ -1,4 +1,4 @@
-# Guia de estudo do P2
+# Guia de estudo do Relatório Gerencial em Excel
 
 Este arquivo é para você, Camila. Ele tem duas partes: o que precisa entender
 para defender o projeto numa entrevista, e o que precisa fazer com as próprias
@@ -101,7 +101,7 @@ ou 5) combina com a natureza cadastrada.
 ### Passo 1: gerar a base
 
 ```bash
-uv run p2 gerar
+uv run fechamento gerar
 ```
 
 Isso cria `data/raw/realizado/` com doze CSVs e `data/raw/orcamento/`.
@@ -112,8 +112,8 @@ Isso é o que você vai descrever na entrevista.
 ### Passo 2: gerar a tabela de conferência
 
 ```bash
-uv run p2 fechar
-uv run p2 conferir --competencia 2025-01
+uv run fechamento fechar
+uv run fechamento conferir --competencia 2025-01
 ```
 
 O segundo comando grava `docs/valores_esperados.csv`. São os números que a
@@ -221,5 +221,5 @@ margem fique na faixa do setor. O documento de calibração mostra a conta.
    dobramento de consulta (query folding).
 2. **DAX:** contexto de filtro e `CALCULATE`. É o conceito que separa quem usa
    Power BI de quem entende Power BI.
-3. **Modelagem dimensional:** o capítulo 1 e 2 do Kimball. O P1 usa modelo
+3. **Modelagem dimensional:** o capítulo 1 e 2 do Kimball. O MIS de Recuperação de Crédito usa modelo
    estrela de verdade e fica mais fácil depois disso.
