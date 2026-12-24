@@ -1,4 +1,4 @@
-"""Fixtures do P2.
+"""Fixtures do Relatório Gerencial em Excel.
 
 A base de doze meses demora alguns segundos para gerar. Gerar uma vez por
 sessao e reaproveitar deixa a suite rapida sem abrir mao de testar contra o

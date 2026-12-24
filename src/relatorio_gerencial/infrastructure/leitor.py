@@ -28,7 +28,7 @@ import pandas as pd
 
 from shared.registro import obter
 
-_log = obter("p2.leitor")
+_log = obter("relatorio_excel.leitor")
 
 # Nomes que aparecem na coluna de valor nos doze meses. Mapa explicito em vez
 # de "tudo que contem valor": assim um nome novo falha alto em vez de ser

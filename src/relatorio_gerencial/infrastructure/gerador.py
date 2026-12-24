@@ -27,7 +27,7 @@ from shared.semente import Semente
 if TYPE_CHECKING:
     import numpy as np
 
-_log = obter("p2.gerador")
+_log = obter("relatorio_excel.gerador")
 
 EMPRESA_FICTICIA = "Distribuidora Vale Verde (empresa ficticia)"
 

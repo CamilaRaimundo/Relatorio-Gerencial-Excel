@@ -1,4 +1,4 @@
-# P2: relatorio gerencial automatizado em Excel.
+# Relatorio gerencial automatizado em Excel.
 #
 # O Excel em si nao roda aqui: ele e do Windows e depende de interface. O que
 # este pacote entrega e a implementacao de referencia em Python, que calcula os
@@ -8,7 +8,7 @@
 [project]
 name = "relatorio-gerencial-excel"
 version = "1.0.0"
-description = "P2: consolidacao mensal e DRE real x orcado, com referencia em Python"
+description = "Consolidacao mensal e DRE real x orcado, com referencia em Python"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "shared",
@@ -33,7 +33,7 @@ packages = ["src/relatorio_gerencial"]
 shared = { git = "https://github.com/CamilaRaimundo/Biblioteca-Comum", tag = "v1.0.0" }
 
 [project.scripts]
-p2 = "relatorio_gerencial.cli:app"
+fechamento = "relatorio_gerencial.cli:app"
 
 [tool.coverage.run]
 omit = ["*/tests/*", "*/__main__.py", "*/conftest.py"]

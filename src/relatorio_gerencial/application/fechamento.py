@@ -30,7 +30,7 @@ from relatorio_gerencial.infrastructure.leitor import (
 from shared.arquivos import gravar_parquet
 from shared.registro import obter
 
-_log = obter("p2.fechamento")
+_log = obter("relatorio_excel.fechamento")
 
 
 @dataclass(frozen=True)
